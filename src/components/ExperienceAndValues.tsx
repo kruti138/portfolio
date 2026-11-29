@@ -12,6 +12,16 @@ const experiences = [
       'Wrote well-documented, production-style Python code applying OOP principles and best practices.',
     ],
   },
+  {
+    date: "JUNE '26 - JULY '26",
+    title: 'Full-Stack Development Intern - DP Infosoft',
+    tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs'],
+    points: [
+      'Designed and built responsive interfaces using React.js, HTML, CSS, and JavaScript for client-facing features.',
+      'Developed REST APIs with Node.js and Express.js, integrated MongoDB, and implemented authentication flows.',
+      'Participated in debugging, testing, and deployment while following clean-code and code-review practices.',
+    ],
+  },
 ];
 
 const values: Array<{
@@ -39,9 +49,9 @@ const values: Array<{
 ];
 
 const stats = [
-  { value: '6.54', label: 'CGPA' },
-  { value: '3', label: 'Projects' },
-  { value: '1', label: 'Internship' },
+  { value: '6.85', label: 'CGPA' },
+  { value: '6', label: 'Projects' },
+  { value: '2', label: 'Internships' },
 ];
 
 function WaveLines({ className }: { className: string }) {

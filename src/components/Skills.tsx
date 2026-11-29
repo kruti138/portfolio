@@ -33,7 +33,7 @@ export default function Skills() {
           <article className="summary-card summary-card-small">
             <h2>Education</h2>
             <p>
-              B.E. in Information Technology, LDRP. CGPA: 6.54. July 2023 -
+              B.E. in Information Technology, LDRP. CGPA: 6.85. July 2023 -
               Present.
             </p>
             <p>HSC, Dream International School. Percentage: 61.11%.</p>
