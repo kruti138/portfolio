@@ -1,8 +1,8 @@
 import { MongoClient, ServerApiVersion } from 'mongodb';
 
-const uri = process.env.MONGODB_URI;
-const dbName = process.env.MONGODB_DB_NAME || 'portfolio';
-const collectionName = process.env.MONGODB_COLLECTION || 'contactMessages';
+const uri = process.env.MONGODB_URI?.trim();
+const dbName = process.env.MONGODB_DB_NAME?.trim() || 'portfolio';
+const collectionName = process.env.MONGODB_COLLECTION?.trim() || 'contactMessages';
 
 let cachedClient;
 
